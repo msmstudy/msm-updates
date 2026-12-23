@@ -1,6 +1,6 @@
 {
     "cf7-to-msm24-crm": {
-        "data": "{\"slug\":\"cf7-to-msm24-crm\",\"version\":\"1.1.2\",\"sha256\":\"14cc37e6a5ca64322032804a0b0a4cf00410b40d46f704e42979ec2349551b7b\",\"released\":1798020397,\"canary\":[\"msmdubai.ae\"],\"requires\":\"5.8\",\"requires_php\":\"7.4\"}",
-        "signature": "lGUJpUtM5vE9Am6HIh69AHKIRiSS0BJYQPwHeYmdbEc+x3ljg5NlodiMyaPw+iKYlI1jiBNTy6oxT+pvd9RwCQ=="
+        "data": "{\"slug\":\"cf7-to-msm24-crm\",\"version\":\"1.1.3\",\"sha256\":\"31b38b69a59a959149e7f3bf356102fcad0d85f581e1afe712ee70f193ef9ccf\",\"released\":1798021648,\"canary\":[\"msmdubai.ae\"],\"requires\":\"5.8\",\"requires_php\":\"7.4\"}",
+        "signature": "0T5vfuRyaDyQWR4CRlq/mgFrjVPZ95RmZoIGnxX/m3R4ddJC9dIdeAuOzsF0WF9/tCnOmcttN9W+wjoKPzQHCw=="
     }
 }
